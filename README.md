@@ -25,3 +25,9 @@ to solve real-world decision-making problems.
 ## Technologies
 - Python
 - JupyterLab
+
+---
+
+https://github.com/user-attachments/assets/895558f1-dfce-4779-bc66-14ae47af9e9e
+
+
